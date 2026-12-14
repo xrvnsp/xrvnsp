@@ -3,10 +3,20 @@
 <style>
 text{font-family:'Space Grotesk','Host Grotesk','Segoe UI',system-ui,-apple-system,sans-serif}
 .mono{font-family:'JetBrains Mono','IBM Plex Mono','SFMono-Regular',Consolas,monospace}
-.pulse{stroke-dasharray:12 18;animation:flow 2.4s linear infinite}
-.pulse-alt{stroke-dasharray:10 20;animation:flow 3.4s linear infinite}
-@keyframes flow{to{stroke-dashoffset:-60}}
-@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+.pulse{stroke-dasharray:14 18;animation:flow 1.8s linear infinite}
+.pulse-alt{stroke-dasharray:12 20;animation:flowRev 2.2s linear infinite}
+.cycle-cyan{stroke-dasharray:120 1048;animation:cycleRun 4.5s linear infinite}
+.cycle-amber{stroke-dasharray:80 1088;stroke-dashoffset:-584;animation:cycleRunAmber 4.5s linear infinite}
+.rail-sweep{stroke-dasharray:110 730;animation:railRun 3.8s linear infinite}
+.card-sweep{stroke-dasharray:72 340;animation:cardRun 3.4s linear infinite}
+.node-breathe{animation:breathe 2.4s ease-in-out infinite}
+@keyframes flow{to{stroke-dashoffset:-64}}
+@keyframes flowRev{to{stroke-dashoffset:64}}
+@keyframes cycleRun{to{stroke-dashoffset:-1168}}
+@keyframes cycleRunAmber{to{stroke-dashoffset:-1752}}
+@keyframes railRun{to{stroke-dashoffset:-840}}
+@keyframes cardRun{to{stroke-dashoffset:-412}}
+@keyframes breathe{0%,100%{opacity:.45}50%{opacity:1}}
 </style>
 <defs>
 <filter id="tronGlow" x="-20%" y="-20%" width="140%" height="140%">
