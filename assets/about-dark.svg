@@ -3,19 +3,11 @@
 <style>
 text{font-family:'Space Grotesk','Host Grotesk','Segoe UI',system-ui,-apple-system,sans-serif}
 .mono{font-family:'JetBrains Mono','IBM Plex Mono','SFMono-Regular',Consolas,monospace}
-.pulse{stroke-dasharray:10 14;animation:flow 1.8s linear infinite}
-.pulse-alt{stroke-dasharray:10 14;animation:flowRev 2.2s linear infinite}
-.cycle-cyan{stroke-dasharray:120 1048;animation:cycleRun 4.5s linear infinite}
-.cycle-amber{stroke-dasharray:80 1088;stroke-dashoffset:-584;animation:cycleRunAmber 4.5s linear infinite}
-.rail-sweep{stroke-dasharray:10 14;animation:flow 2.4s linear infinite}
-.card-sweep{stroke-dasharray:10 14;animation:flow 2.2s linear infinite}
+.pulse{stroke-dasharray:8 12;animation:flow 1.8s linear infinite}
+.pulse-alt{stroke-dasharray:8 12;animation:flowRev 2.2s linear infinite}
 .node-breathe{animation:breathe 2.4s ease-in-out infinite}
-@keyframes flow{to{stroke-dashoffset:-48}}
-@keyframes flowRev{to{stroke-dashoffset:48}}
-@keyframes cycleRun{to{stroke-dashoffset:-1168}}
-@keyframes cycleRunAmber{to{stroke-dashoffset:-1752}}
-@keyframes railRun{to{stroke-dashoffset:-840}}
-@keyframes cardRun{to{stroke-dashoffset:-412}}
+@keyframes flow{to{stroke-dashoffset:-40}}
+@keyframes flowRev{to{stroke-dashoffset:40}}
 @keyframes breathe{0%,100%{opacity:.45}50%{opacity:1}}
 </style>
 <defs>
